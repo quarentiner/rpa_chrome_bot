@@ -1,0 +1,21 @@
+full_name,email,country,join_date,newsletter,plan,notes,terms
+Sample User 01,user01@example.com,United States,2026-05-02,No,Pro,Automated test record 01,Yes
+Sample User 02,user02@example.com,Canada,2026-05-03,Yes,Enterprise,Automated test record 02,Yes
+Sample User 03,user03@example.com,Germany,2026-05-04,No,Basic,Automated test record 03,Yes
+Sample User 04,user04@example.com,India,2026-05-05,Yes,Pro,Automated test record 04,Yes
+Sample User 05,user05@example.com,United States,2026-05-06,No,Enterprise,Automated test record 05,Yes
+Sample User 06,user06@example.com,Canada,2026-05-07,Yes,Basic,Automated test record 06,Yes
+Sample User 07,user07@example.com,Germany,2026-05-08,No,Pro,Automated test record 07,Yes
+Sample User 08,user08@example.com,India,2026-05-09,Yes,Enterprise,Automated test record 08,Yes
+Sample User 09,user09@example.com,United States,2026-05-10,No,Basic,Automated test record 09,Yes
+Sample User 10,user10@example.com,Canada,2026-05-11,Yes,Pro,Automated test record 10,Yes
+Sample User 11,user11@example.com,Germany,2026-05-12,No,Enterprise,Automated test record 11,Yes
+Sample User 12,user12@example.com,India,2026-05-13,Yes,Basic,Automated test record 12,Yes
+Sample User 13,user13@example.com,United States,2026-05-14,No,Pro,Automated test record 13,Yes
+Sample User 14,user14@example.com,Canada,2026-05-15,Yes,Enterprise,Automated test record 14,Yes
+Sample User 15,user15@example.com,Germany,2026-05-16,No,Basic,Automated test record 15,Yes
+Sample User 16,user16@example.com,India,2026-05-17,Yes,Pro,Automated test record 16,Yes
+Sample User 17,user17@example.com,United States,2026-05-18,No,Enterprise,Automated test record 17,Yes
+Sample User 18,user18@example.com,Canada,2026-05-19,Yes,Basic,Automated test record 18,Yes
+Sample User 19,user19@example.com,Germany,2026-05-20,No,Pro,Automated test record 19,Yes
+Sample User 20,user20@example.com,India,2026-05-21,Yes,Enterprise,Automated test record 20,Yes

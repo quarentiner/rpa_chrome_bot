@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RPA Demo Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; max-width: 960px; }
+    .grid { display: grid; grid-template-columns: 220px 1fr; gap: 12px 16px; align-items: center; }
+    input, select, textarea, button { font-size: 14px; padding: 8px; }
+    textarea { min-height: 90px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 20px; }
+    #status_message { font-weight: bold; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f6f6f6; }
+  </style>
+</head>
+<body>
+  <h1>RPA Demo Form</h1>
+  <p>This local page is included so you can validate the bot end to end in Chrome with 20 sample records.</p>
+
+  <div class="card">
+    <form id="demoForm">
+      <div class="grid">
+        <label for="full_name">Full Name</label>
+        <input id="full_name" name="full_name" type="text" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" />
+
+        <label for="country">Country</label>
+        <select id="country" name="country">
+          <option value="">Choose...</option>
+          <option>India</option>
+          <option>United States</option>
+          <option>Canada</option>
+          <option>Germany</option>
+        </select>
+
+        <label for="join_date">Join Date</label>
+        <input id="join_date" name="join_date" type="date" />
+
+        <label for="newsletter">Newsletter</label>
+        <input id="newsletter" name="newsletter" type="checkbox" />
+
+        <label for="plan">Plan</label>
+        <select id="plan" name="plan">
+          <option value="">Choose...</option>
+          <option>Basic</option>
+          <option>Pro</option>
+          <option>Enterprise</option>
+        </select>
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes"></textarea>
+
+        <label for="terms">Terms</label>
+        <input id="terms" name="terms" type="checkbox" />
+      </div>
+
+      <div style="margin-top: 16px;">
+        <button id="submit_btn" type="submit">Submit</button>
+      </div>
+      <div id="status_message" aria-live="polite"></div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Submitted Records</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Full Name</th><th>Email</th><th>Country</th><th>Join Date</th><th>Newsletter</th><th>Plan</th><th>Notes</th><th>Terms</th>
+        </tr>
+      </thead>
+      <tbody id="submitted_log"></tbody>
+    </table>
+  </div>
+
+  <script>
+    let count = 0;
+    const form = document.getElementById('demoForm');
+    const status = document.getElementById('status_message');
+    const log = document.getElementById('submitted_log');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      count += 1;
+      const row = document.createElement('tr');
+      const values = {
+        full_name: document.getElementById('full_name').value,
+        email: document.getElementById('email').value,
+        country: document.getElementById('country').value,
+        join_date: document.getElementById('join_date').value,
+        newsletter: document.getElementById('newsletter').checked ? 'Yes' : 'No',
+        plan: document.getElementById('plan').value,
+        notes: document.getElementById('notes').value,
+        terms: document.getElementById('terms').checked ? 'Yes' : 'No',
+      };
+      row.innerHTML = `<td>${count}</td><td>${values.full_name}</td><td>${values.email}</td><td>${values.country}</td><td>${values.join_date}</td><td>${values.newsletter}</td><td>${values.plan}</td><td>${values.notes}</td><td>${values.terms}</td>`;
+      log.appendChild(row);
+      status.textContent = `Submitted record ${count}`;
+      form.reset();
+      document.getElementById('full_name').focus();
+    });
+  </script>
+</body>
+</html>

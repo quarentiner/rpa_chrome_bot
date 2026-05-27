@@ -1,0 +1,9 @@
+field_name,source_column,selector,selector_type,field_type,required,options,notes
+Full Name,full_name,#full_name,css,text,TRUE,,Text input
+Email,email,#email,css,text,TRUE,,Text input
+Country,country,#country,css,select,TRUE,visible_text,Select by visible option text
+Join Date,join_date,#join_date,css,date,TRUE,,HTML5 date input
+Newsletter,newsletter,#newsletter,css,checkbox,FALSE,truthy_yes,Checked when value is Yes/True/1
+Plan,plan,#plan,css,select,TRUE,visible_text,Select by visible option text
+Notes,notes,#notes,css,textarea,FALSE,,Multi-line text area
+Terms,terms,#terms,css,checkbox,TRUE,truthy_yes,Required checkbox
